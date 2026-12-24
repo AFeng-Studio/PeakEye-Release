@@ -1,0 +1,9 @@
+# 安装包走 GitHub Releases 资产；单个 git 文件不能超过 100MB（PC 安装包约 205MB）。
+*.exe
+*.msi
+*.apk
+*.aab
+*.dmg
+*.pkg
+*.7z
+*.zip
