@@ -11,7 +11,7 @@ PeakEye 官方安装包下载仓库（Windows 电脑端 + Android 手机端）�
 | 平台 | 文件 | 说明 |
 | --- | --- | --- |
 | Windows | `PeakEye-Setup-3.38.0.exe` | 电脑端安装包 |
-| Android | `PeakEye-v3.32.1.apk` | 手机端安装包（覆盖安装请使用相同签名的正式包） |
+| Android | `PeakEye-v3.32.2.apk` | 手机端安装包（覆盖安装请使用相同签名的正式包） |
 
 本次更新要点：
 
@@ -20,7 +20,7 @@ PeakEye 官方安装包下载仓库（Windows 电脑端 + Android 手机端）�
 - 手机端商城改为启动后后台拉取公开静态 `catalog.json`（`PeakEye-Catalog`），不阻塞、无假商品占位；
   点击商品优先跳转对应购物 App（淘宝/京东/拼多多），失败再回退系统浏览器。
 - 手机端隐私政策更新为 v1.2（静态目录、不收集设备标识、不做点击统计）。
-- Android 3.32.1 修复商城顶部“商城 / 返回 / 刷新推荐”与系统状态栏重叠的问题。
+- Android 3.32.1 修复商城顶部“商城 / 返回 / 刷新推荐”与系统状态栏重叠的问题；3.32.2 修复录像流式传输首轮校验重试时手机端短暂误显示“SHA-256 不一致”的问题。
 
 ## 校验
 
@@ -28,7 +28,7 @@ PeakEye 官方安装包下载仓库（Windows 电脑端 + Android 手机端）�
 
 ```powershell
 Get-FileHash .\PeakEye-Setup-3.38.0.exe -Algorithm SHA256
-Get-FileHash .\PeakEye-v3.32.1.apk -Algorithm SHA256
+Get-FileHash .\PeakEye-v3.32.2.apk -Algorithm SHA256
 ```
 
 ## 注意
