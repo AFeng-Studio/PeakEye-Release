@@ -1,6 +1,6 @@
 # PeakEye-Release
 
-PeakEye 官方安装包下载仓库（Windows 电脑端 + Android 手机端）。
+PeakEye 官方安装包与产品资料下载仓库（Windows 电脑端 + Android 手机端）。
 
 - 源码仓库为私有仓库，不在此公开。
 - 本仓库只分发编译产物与校验和；**不含商城目录**（静态商品目录在单独的公开仓库 `PeakEye-Catalog`）。
@@ -12,6 +12,13 @@ PeakEye 官方安装包下载仓库（Windows 电脑端 + Android 手机端）�
 | --- | --- | --- |
 | Windows | `PeakEye-Setup-3.38.0.exe` | 电脑端安装包 |
 | Android | `PeakEye-v3.32.2.apk` | 手机端安装包（覆盖安装请使用相同签名的正式包） |
+
+## 产品资料
+
+- [PeakEye 产品宣传文档（PDF，3 页，约 14.3 MB）](PeakEye-产品宣传文档.pdf)
+  - 第 1 页：产品概览与单设备直播真机实拍
+  - 第 2 页：两台真机同时在线、多设备管理
+  - 第 3 页：记录模式、原片回传与保存目录
 
 本次更新要点：
 
@@ -29,6 +36,7 @@ PeakEye 官方安装包下载仓库（Windows 电脑端 + Android 手机端）�
 ```powershell
 Get-FileHash .\PeakEye-Setup-3.38.0.exe -Algorithm SHA256
 Get-FileHash .\PeakEye-v3.32.2.apk -Algorithm SHA256
+Get-FileHash .\PeakEye-产品宣传文档.pdf -Algorithm SHA256
 ```
 
 ## 注意
