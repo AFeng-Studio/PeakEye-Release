@@ -15,7 +15,7 @@ PeakEye 官方安装包与产品资料下载仓库（Windows 电脑端 + Android
 
 ## 产品资料
 
-- [PeakEye 产品宣传文档（PDF，3 页，约 14.3 MB）](PeakEye-产品宣传文档.pdf)
+- [PeakEye 产品宣传文档（PDF，3 页，约 14.3 MB）](PeakEye-poster.pdf)
   - 第 1 页：产品概览与单设备直播真机实拍
   - 第 2 页：两台真机同时在线、多设备管理
   - 第 3 页：记录模式、原片回传与保存目录
@@ -36,7 +36,7 @@ PeakEye 官方安装包与产品资料下载仓库（Windows 电脑端 + Android
 ```powershell
 Get-FileHash .\PeakEye-Setup-3.38.0.exe -Algorithm SHA256
 Get-FileHash .\PeakEye-v3.32.2.apk -Algorithm SHA256
-Get-FileHash .\PeakEye-产品宣传文档.pdf -Algorithm SHA256
+Get-FileHash .\PeakEye-poster.pdf -Algorithm SHA256
 ```
 
 ## 注意
