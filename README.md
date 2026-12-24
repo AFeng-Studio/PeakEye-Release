@@ -6,20 +6,28 @@ PeakEye 官方安装包下载仓库（Windows 电脑端 + Android 手机端）�
 - 本仓库只分发编译产物与校验和；**不含商城目录**（静态商品目录在单独的公开仓库 `PeakEye-Catalog`）。
 - 下载请到 [Releases](https://github.com/AFeng-Studio/PeakEye-Release/releases/latest)。
 
-## 当前版本
+## 最新版本（v3.38.0 发行）
 
 | 平台 | 文件 | 说明 |
 | --- | --- | --- |
-| Windows | `PeakEye-Setup-3.37.13.exe` | 电脑端安装包 |
-| Android | `PeakEye-v3.31.9.apk` | 手机端安装包（覆盖安装请使用相同签名的正式包） |
+| Windows | `PeakEye-Setup-3.38.0.exe` | 电脑端安装包 |
+| Android | `PeakEye-v3.32.0.apk` | 手机端安装包（覆盖安装请使用相同签名的正式包） |
+
+本次更新要点：
+
+- 软件全免费、无需登录（电脑端关闭登录入口；账号代码保留，仅代码开关关闭）。
+- 电脑端关闭画面水印。
+- 手机端商城改为启动后后台拉取公开静态 `catalog.json`（`PeakEye-Catalog`），不阻塞、无假商品占位；
+  点击商品优先跳转对应购物 App（淘宝/京东/拼多多），失败再回退系统浏览器。
+- 手机端隐私政策更新为 v1.2（静态目录、不收集设备标识、不做点击统计）。
 
 ## 校验
 
 `SHA256SUMS.txt` 列出当前版本安装包的 SHA-256。下载后可自行校验，例如 PowerShell：
 
 ```powershell
-Get-FileHash .\PeakEye-Setup-3.37.13.exe -Algorithm SHA256
-Get-FileHash .\PeakEye-v3.31.9.apk -Algorithm SHA256
+Get-FileHash .\PeakEye-Setup-3.38.0.exe -Algorithm SHA256
+Get-FileHash .\PeakEye-v3.32.0.apk -Algorithm SHA256
 ```
 
 ## 注意

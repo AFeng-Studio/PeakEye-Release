@@ -1,2 +1,2 @@
-c8cb7f841d8ba2a3616624908ca9f8fdc5e35036b945e95c376e275bba934971  PeakEye-Setup-3.37.13.exe
-474dab2a4abf50d8729680a0e55cac6fbea04036f66f4bedaf5e9b7bfdfd0bff  PeakEye-v3.31.9.apk
+5b584e8e5005f65003040196375eb56ce26870d6d696d8b3256cf1b3317667cd  PeakEye-Setup-3.38.0.exe
+f65bf2423fba290c1ec6aac03dfa7ea2f1ddbeefd7a74ab88dfe8c5ee2dfde03  PeakEye-v3.32.0.apk
