@@ -1,10 +1,9 @@
-# Installer (.exe, ~205MB) is published as GitHub Releases asset (git single-file limit 100MB).
+# Installer/APK are published as GitHub Releases assets (git single-file limit 100MB).
 *.exe
 *.msi
+*.apk
 *.aab
 *.dmg
 *.pkg
 *.7z
 *.zip
-# APK (< 20MB) is also committed so jsDelivr can mirror it for mainland China users:
-# https://cdn.jsdelivr.net/gh/AFeng-Studio/PeakEye-Release@main/PeakEye-v3.32.5.apk
