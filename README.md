@@ -6,12 +6,12 @@ PeakEye 官方安装包与产品资料下载仓库（Windows 电脑端 + Android
 - 本仓库只分发编译产物与校验和；**不含商城目录**（静态商品目录在单独的公开仓库 `PeakEye-Catalog`）。
 - 下载请到 [Releases](https://github.com/AFeng-Studio/PeakEye-Release/releases/latest)。
 
-## 最新版本（v3.38.3 发行）
+## 最新版本（v3.38.3 发行；Android 于 2026-12-28 更新至 3.32.15）
 
 | 平台 | 文件 | 说明 |
 | --- | --- | --- |
 | Windows | `PeakEye-Setup-3.38.3.exe` | 电脑端安装包 |
-| Android | `PeakEye-v3.32.10.apk` | 手机端安装包（覆盖安装请使用相同签名的正式包） |
+| Android | `PeakEye-v3.32.15.apk` | 手机端安装包（versionCode 271；覆盖安装请使用相同签名的正式包） |
 
 ## 产品资料
 
@@ -22,11 +22,11 @@ PeakEye 官方安装包与产品资料下载仓库（Windows 电脑端 + Android
 
 本次更新要点：
 
-- 同一部手机同时开 USB 网络共享与 WiFi 时，电脑端按设备 UID 合并多网卡地址：一部手机只显示一个直播气泡/一个记录气泡，并优先走同网段（USB 共享）地址。
-- 修复手机退出「记录模式」后仍可能继续广播 `CAMLINK4 RECORD`、记录气泡不消失的问题；记录模式增加状态自愈兜底。
-- 手机端：直播/记录广播与记录握手统一设备身份（UID）；直播↔记录自动切换、掉线重连、名字跟随都按同一设备识别。
-- 电脑端：Bridge / Receiver 按职责拆分，被吞异常改为节流日志；记录传输按 UID 合并；清理重复定义与过期自检。
-- 版本号：电脑 3.38.3；手机 3.32.10（versionCode 266）。
+- Android 3.32.15（versionCode 271）：商城取消全目录商品总数上限，每个栏目 **3–4 条**精选（当前 33 条，覆盖多种价位层级）；每个栏目独立（U盘/硬盘分开）。
+- Android 商城界面：白底气泡内纯文字栏目按字宽紧凑换行，两端对齐（Word 规则）；右上角只有无文字、无气泡的 `▾/▴` 收纳箭头；气泡展开为列表上层 overlay，**不挤动商品列表**。
+- Android 商城商品卡：价格只写「**预估到手 ¥X**」，不再带“以平台页面为准”；去掉价格第二行预留，价格与「去购买」更紧凑；顶部提示为「优质商品推荐，以下为第三方推荐链接，价格与库存以对应平台页面为准」。
+- 电脑端 3.38.3：同一部手机同时开 USB 网络共享与 WiFi 时按设备 UID 合并多网卡地址，只显示一个直播气泡/一个记录气泡，并优先走同网段（USB 共享）地址；修复退出记录模式后仍可能广播 `CAMLINK4 RECORD` 的问题；Bridge / Receiver 拆分、异常节流日志、重复定义与过期自检清理。
+- 版本号：电脑 3.38.3；手机 3.32.15（versionCode 271）。
 
 ## 校验
 
@@ -34,7 +34,7 @@ PeakEye 官方安装包与产品资料下载仓库（Windows 电脑端 + Android
 
 ```powershell
 Get-FileHash .\PeakEye-Setup-3.38.3.exe -Algorithm SHA256
-Get-FileHash .\PeakEye-v3.32.10.apk -Algorithm SHA256
+Get-FileHash .\PeakEye-v3.32.15.apk -Algorithm SHA256
 Get-FileHash .\PeakEye-poster.pdf -Algorithm SHA256
 ```
 
